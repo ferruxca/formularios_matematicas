@@ -41,6 +41,14 @@ php -S localhost:8000
 
 Nota: Si utilizas otro puerto o un servidor diferente (Apache/Nginx), asegúrate de servir la raíz del proyecto y permitir la ejecución de archivos `.php`.
 
+## Sitio de prueba
+
+Puedes visitar la versión desplegada de este sitio en:
+
+- https://mate.ferruzca.com/
+
+Si detectas diferencias con respecto al código de este repositorio, por favor abre un issue.
+
 ## Tecnologías y dependencias
 
 - PHP + HTML + CSS + JavaScript (sin frameworks de servidor).
